@@ -7,15 +7,12 @@ Bạn không cần cài gì trên máy. Làm hết trên trình duyệt, khoản
 - **D1**: cuốn sổ ghi chép (database) lưu tài khoản, chấm công, kho, đơn hàng.
 - **SETUP_KEY**: chìa khoá riêng của chủ quán, dùng để tạo hoặc lấy lại tài khoản.
 
-## Bước 1 — Tạo database
-1. Vào https://dash.cloudflare.com (chưa có tài khoản thì đăng ký, chọn gói Free).
-2. Menu trái: **Storage & databases** → **D1 SQL database** → **Create database**.
-3. Tên: `phuctea-db` → **Create**.
-4. Copy dòng **Database ID** và gửi cho Claude để điền vào code. Mã này không phải mật khẩu.
+## Bước 1 — Tạo database (đã xong)
+Database `phuctea-db` đã tạo và mã đã điền vào `cloudflare.config.ts`.
 
 ## Bước 2 — Gộp code vào nhánh chính
 Mở Pull Request trên GitHub → **Ready for review** → **Merge pull request**.
-(Chỉ làm sau khi Claude đã điền Database ID.)
+Sau khi merge, đổi tên repo: **Settings** → **General** → **Repository name** → `phuctea` → **Rename**.
 
 ## Bước 3 — Đưa lên mạng
 1. Cloudflare: **Workers & Pages** → **Create application** → **GitHub**.
