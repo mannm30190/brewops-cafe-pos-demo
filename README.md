@@ -1,4 +1,4 @@
-# Gói Bàn Giao Dự Án: BrewOps — Web App POS & Chấm Công Quán Cafe
+# Gói Bàn Giao Dự Án: PhucTea — Web App POS & Chấm Công Quán Cafe
 
 Tài liệu này đóng gói toàn bộ yêu cầu, bản demo đã kiểm thử và prompt khởi tạo để bạn mang sang dự án/phiên chat mới phát triển tiếp (nối database Cloudflare D1 và đưa lên mạng miễn phí).
 

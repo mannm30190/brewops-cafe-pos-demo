@@ -3,7 +3,7 @@ import { HttpError } from './http.js';
 // Gói Workers miễn phí chỉ cho ~10ms CPU mỗi request nên số vòng lặp phải vừa phải.
 // Bù lại: khoá tạm khi nhập sai nhiều lần (xem limit()).
 const ITERATIONS = 20000;
-const COOKIE = 'brewops_session';
+const COOKIE = 'phuctea_session';
 const enc = new TextEncoder();
 
 const hex = (buf) => [...new Uint8Array(buf)].map((b) => b.toString(16).padStart(2, '0')).join('');

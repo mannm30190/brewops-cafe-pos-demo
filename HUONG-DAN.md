@@ -1,4 +1,4 @@
-# Hướng dẫn đưa BrewOps lên mạng (gói miễn phí Cloudflare)
+# Hướng dẫn đưa PhucTea lên mạng (gói miễn phí Cloudflare)
 
 Bạn không cần cài gì trên máy. Làm hết trên trình duyệt, khoảng 20–30 phút.
 
@@ -10,7 +10,7 @@ Bạn không cần cài gì trên máy. Làm hết trên trình duyệt, khoản
 ## Bước 1 — Tạo database
 1. Vào https://dash.cloudflare.com (chưa có tài khoản thì đăng ký, chọn gói Free).
 2. Menu trái: **Storage & databases** → **D1 SQL database** → **Create database**.
-3. Tên: `brewops-db` → **Create**.
+3. Tên: `phuctea-db` → **Create**.
 4. Copy dòng **Database ID** và gửi cho Claude để điền vào code. Mã này không phải mật khẩu.
 
 ## Bước 2 — Gộp code vào nhánh chính
@@ -19,16 +19,16 @@ Mở Pull Request trên GitHub → **Ready for review** → **Merge pull request
 
 ## Bước 3 — Đưa lên mạng
 1. Cloudflare: **Workers & Pages** → **Create application** → **GitHub**.
-2. Chọn repo `brewops-cafe-pos-demo`.
+2. Chọn repo `phuctea`.
 3. Điền:
-   - Project name: `brewops` (bắt buộc đúng chữ này)
+   - Project name: `phuctea` (bắt buộc đúng chữ này)
    - Build command: để trống
    - Deploy command: `npm run deploy`
    - Bỏ tick phần build cho nhánh khác (non-production branches), nếu có.
-4. **Save and Deploy**. Đợi vài phút, bạn nhận link dạng `https://brewops.<tên-bạn>.workers.dev`.
+4. **Save and Deploy**. Đợi vài phút, bạn nhận link dạng `https://phuctea.<tên-bạn>.workers.dev`.
 
 ## Bước 4 — Đặt SETUP_KEY
-1. Mở Worker `brewops` → **Settings** → **Variables and Secrets** → **Add**.
+1. Mở Worker `phuctea` → **Settings** → **Variables and Secrets** → **Add**.
 2. Type: **Secret**. Name: `SETUP_KEY`. Value: một câu dài ít nhất 12 ký tự, tự bạn nghĩ.
 3. **Deploy**. Ghi mã này ra giấy, cất kỹ. **Không gửi mã này vào chat.**
 

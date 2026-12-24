@@ -1,9 +1,9 @@
 // --- MÃ THIẾT BỊ (phát hiện chấm công hộ) ---
 function getDeviceId() {
-  let id = localStorage.getItem('brewops_device_id');
+  let id = localStorage.getItem('phuctea_device_id');
   if (!/^DEV-[A-Z0-9]{6,32}$/.test(id || '')) {
     id = 'DEV-' + Array.from(crypto.getRandomValues(new Uint8Array(6)), b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
-    localStorage.setItem('brewops_device_id', id);
+    localStorage.setItem('phuctea_device_id', id);
   }
   return id;
 }
@@ -136,7 +136,7 @@ function setLoginMode(mode) {
     emailBtn.className = 'py-2 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] shadow-sm';
     phoneBtn.className = 'py-2 rounded-lg text-xs font-bold text-[var(--muted-foreground)]';
     label.textContent = 'Email đăng nhập';
-    input.placeholder = 'VD: chuquan@brewops.vn';
+    input.placeholder = 'VD: chuquan@example.com';
   } else {
     phoneBtn.className = 'py-2 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] shadow-sm';
     emailBtn.className = 'py-2 rounded-lg text-xs font-bold text-[var(--muted-foreground)]';
@@ -349,7 +349,7 @@ function switchTabVisibility(tabId) {
     if (sec) sec.classList.toggle('hidden', t.id !== tabId);
   });
   const current = TABS.find(t => t.id === tabId);
-  document.getElementById('mobile-header-title').textContent = current ? current.label : 'BrewOps';
+  document.getElementById('mobile-header-title').textContent = current ? current.label : 'PhucTea';
 }
 
 function switchTab(tabId) {
